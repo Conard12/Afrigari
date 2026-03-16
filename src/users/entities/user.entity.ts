@@ -1,0 +1,1 @@
+// User Entity — À implémenter par chaque développeur selon sa base de données
